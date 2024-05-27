@@ -18,3 +18,8 @@ Adicional a esto, el programa solo puede leer archivos generados por el mismo. L
 A partir de ello, se generan dos archivos: 1- "AddressLog.dat" es el archivo encargado de almacenar todos los objetos necesarios para la persistencia de los datos. 2- "Contact.txt" es el archivo para la presentación agradable para la vista del usuario y este presenta la lista creada a partir del archivo creado.
 ![image](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/708f75ea-30e2-42e3-8673-5a2d4b6f37ed)
 
+## A.2) Lista de clases
+
+Como se menciona anteriormente el sistema cuenta con 4 clases principales, además de contar con dos clases dedicadas a las pruebas del directorio "address_data"
+![image](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/a09c737e-d5a9-4ea5-a85d-dbcc2157063f)
+En la siguiente página se explicará a fondo la estructura y el por qué de ciertas bibliotecas.
