@@ -21,5 +21,7 @@ A partir de ello, se generan dos archivos: 1- "AddressLog.dat" es el archivo enc
 ## A.2) Lista de clases
 
 Como se menciona anteriormente el sistema cuenta con 4 clases principales, además de contar con dos clases dedicadas a las pruebas del directorio "address_data"
+
 ![image](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/a09c737e-d5a9-4ea5-a85d-dbcc2157063f)
+
 En la siguiente página se explicará a fondo la estructura y el por qué de ciertas bibliotecas.
