@@ -1,6 +1,3 @@
-
-![Captura de pantalla 2024-05-26 215904](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/14062f17-73eb-4b8d-9e91-8f6b46a30ad4)
-![Captura de pantalla 2024-05-26 215904](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/c28b7c18-e001-410b-9ce2-887986aeab05)
 # Welcome to the Frias_GarciaProyectoIntegrador wiki!
 
 
