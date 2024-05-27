@@ -18,7 +18,7 @@ De ese modo, se aumenta la eficiencia de la JVM ya que de no asignar, la máquin
 Considero que es la clase de mayor valor para el sistema ya que es la encargada de hacer el CRUD de mi lista de contactos adicionalmente es la encargada de verificar que no exista contactos duplicados como la creación de los documentos para la persistencia de los datos. Así que analicemos de manera detallada la clase.
 ![image](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/dc42a47f-8d87-4e07-92c8-8a4505d19a90)
 Primero se crea la lista, en este caso se optó por utilizar la biblioteca TreeMap. Me percaté que durante los cursos de programación de hace tiempo, los chicos de semestres superiores utilizaban algo llamado "map" para sus trabajos así que revisando un poco sobre las arrayList decidí cambiar la biblioteca para los arraylist por una de "map" ya que las operaciones son más rápidas y son en tiempo real. En este caso, al necesitar imprimir las entradas de forma alfabética fue la opción utilizar la versión de **TreeMap** donde al declarar el valor clave para el mapa este puede organizar de forma jerárquica por medio de los apellidos pero todavía no entremos en detalles.    
-### Generación del directorio Contacts, y los archivos AddressLog.dat y Contact.txt
+* Generación del directorio Contacts, y los archivos AddressLog.dat y Contact.txt *
 Con las líneas posterior a la declaración del TreeMap. Podemos ver la creación del "Path" para crear el directorio y los archivos, en dichas líneas, se utilizan clases como Path y System para obtener una dirección universal "user.home" (Las imágenes se muestran al principio de la descripción)...
 
 Prosiguiendo el constructor principal de la clase es el encargado de crear
