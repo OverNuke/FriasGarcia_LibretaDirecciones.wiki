@@ -27,4 +27,11 @@ Prosiguiendo el constructor principal de la clase es el encargado de comprobar l
 
 Después tenemos "Getter" para las variables de las clases donde son utilizadas en las pruebas unitarias. Seguido de ello aparece el método "addContact" esté utiliza la estructura try & catch (La mayoría de métodos lo utiliza), después comprueba en el mapa los datos ingresados, una vez añadido el contacto se almacena de una vez en el archivo y se crea una impresión en el .txt para la apreciación del usuario.    
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/d21b677e-16bc-460c-b7ea-c9dc8118617a)
-El método "saveContact" 
+El método "saveContact" es el uno de los dos principales a cargo de almacenar los objetos en el archivo. Aquí se comienza a escribir en el archivo "Contact.txt" las entradas entendibles para el usuario, ahora bien realizamos el mismo procedimiento para el archivo "AddressLog.dat" para los objetos y el programa puede almacenarlos y luego cargarlos para la siguiente sesión. Así mismo si el usuario cambie el nombre del archivo ".dat" puede crear una nueva lista o bien utilizar la lista actual y cargar la anterior después. 
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/ad94030d-bda3-4268-9f68-280d1c8e0165)   
+Siguiendo los métodos más sencillos son de la clase. A través de operaciones que viene en la biblioteca de "TreeMap" se eliminan el contacto y se busca: con "contactMap.remove(lastName)" se remueven del mapa y con "contactMap.containsKey(lastName)"    
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/57ee1acc-1e0e-487f-b10f-0f89eec4778a)   
+Pasa lo mismo con el método para imprimir todos los contactos registrados, únicamente usando el loop se imprimen los registro y en caso de que este se encuentre vacío muestra un mensaje.    
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/af310642-b9fb-4770-9d86-7a2f27c3721e)    
+Para terminar se utilizan tres métodos con la misma funcionalidad pero con objetivos diferentes, al comenzar con las pruebas se observó una duplicidad de código. El código se utiliza para cargar los datos desde un archivo generado por la aplicación pero se le ha cambiado el nombre y otro es el iniciador por defecto del "AddressLog.dat"     
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/907c7ed0-71da-4b29-86c1-50e17ddd66af)
