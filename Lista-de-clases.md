@@ -35,3 +35,17 @@ Pasa lo mismo con el método para imprimir todos los contactos registrados, úni
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/af310642-b9fb-4770-9d86-7a2f27c3721e)    
 Para terminar se utilizan tres métodos con la misma funcionalidad pero con objetivos diferentes, al comenzar con las pruebas se observó una duplicidad de código. El código se utiliza para cargar los datos desde un archivo generado por la aplicación pero se le ha cambiado el nombre y otro es el iniciador por defecto del "AddressLog.dat"     
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/907c7ed0-71da-4b29-86c1-50e17ddd66af)
+
+## Menu
+Esta clase se ha dedicado a la implementación de la estructura encargada de abarcar las operaciones siguientes:
+a) Cargar un archivo
+b) Agregar contacto
+c) Eliminar contacto
+d) Buscar contacto
+e) Mostrar todos los contactos
+f) Salir del programa
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/68a50dc7-4e7f-4e38-870f-d4ee5a1fb88e)   
+Para iniciar podemos apreciar la implementación de bibliotecas para el manejo de errores en las entradas (Recordemos que es una de las situaciones más volátiles porque no sabemos como actuar el usuario), para poder leer archivos o entradas. Después con un modelo de ASCII ART mismo que puede mejorar en el post mortem del sistema para aprovechar las dependencias como Spring aplicando un "banner"
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/c5a61044-f29d-4801-ab9f-4237b18f5c7f)   
+
+En el método displayMenu comienza mostrando algunos mensajes de bienvenida después comienza un loop que imprime el menú cada vez que se termine un ciclo.
