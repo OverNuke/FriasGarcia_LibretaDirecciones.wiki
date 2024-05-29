@@ -21,8 +21,10 @@ Primero se crea la lista, en este caso se optó por utilizar la biblioteca TreeM
 * Generación del directorio Contacts, y los archivos AddressLog.dat y Contact.txt *
 Con las líneas posterior a la declaración del TreeMap. Podemos ver la creación del "Path" para crear el directorio y los archivos, en dichas líneas, se utilizan clases como Path y System para obtener una dirección universal "user.home" (Las imágenes se muestran al principio de la descripción)...
 
-Prosiguiendo el constructor principal de la clase es el encargado de comprobar la existencia de los archivos y si el archivo ya existe llama al método "loadFileAddressLog" para comprobar datos previos en el archivo.
+Prosiguiendo el constructor principal de la clase es el encargado de comprobar la existencia de los archivos y si el archivo ya existe llama al método "loadFileAddressLog" para comprobar datos previos en el archivo.      
 
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/407c8baa-4bbd-4dd2-b258-f4a8c22af57d)
 
-Después tenemos "Getter" para las variables de las clases donde son utilizadas en las pruebas unitarias. Seguido de ello aparece el 
+Después tenemos "Getter" para las variables de las clases donde son utilizadas en las pruebas unitarias. Seguido de ello aparece el método "addContact" esté utiliza la estructura try & catch (La mayoría de métodos lo utiliza), después comprueba en el mapa los datos ingresados, una vez añadido el contacto se almacena de una vez en el archivo y se crea una impresión en el .txt para la apreciación del usuario.    
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/d21b677e-16bc-460c-b7ea-c9dc8118617a)
+El método "saveContact" 
