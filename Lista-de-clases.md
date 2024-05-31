@@ -49,3 +49,12 @@ Para iniciar podemos apreciar la implementación de bibliotecas para el manejo d
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/c5a61044-f29d-4801-ab9f-4237b18f5c7f)   
 
 En el método displayMenu comienza mostrando algunos mensajes de bienvenida después comienza un loop que imprime el menú cada vez que se termine un ciclo.
+En las opciones no existe una explicación tan detallada, debido a que solo son la llamada a los métodos creados en la clase "AddressBook"    
+Aquí algunos ejemplos:    
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/ab363ed5-2912-49c4-837d-94d2b348f3b3)    
+Además existen algunas declaraciones encargadas de abarcar problemas en las entradas de usuario así como los cierres repentinos "ctrl + d" o ^D    
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/03f4ec02-d4e5-4e43-ae4c-8d6cba62b65f)
+
+## AddressBookApplication  
+Es la clase encargada de iniciar la aplicación, haciendo uso de la librería de Spring esta clase permite iniciar el programa con las etiquetas de "SpringBootApplication", luego iniciar con "run" y finalmente se obtiene el bean para la clase "Menu" dando inicio al sistema.     
+![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/dce9ef36-f71d-4b0d-96c6-088f6af1356e)    
