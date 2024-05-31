@@ -1,4 +1,4 @@
-# Welcome to the Frias_GarciaProyectoIntegrador wiki!
+# Welcome to the FriasGarcia_ProyectoIntegrador wiki!
 
 
 ## Sección A
