@@ -1,4 +1,4 @@
-### Pom.xml
+## Pom.xml
 Antes de pasar a las clases principales, hablemos un poco del "pom.xml" al ser un proyecto basado en Maven con el objetivo de poder realizar pruebas unitarias es necesario añadir ciertas dependencias y con respecto al proyecto las que utilice son:   
 ![image](https://github.com/OverNuke/Frias_GarciaProyectoIntegrador/assets/165818424/0e2bf271-9c4c-464b-942a-40873dde359d)   
 * Spring: La documentación nos menciona que es una herramienta que hace que el desarrollo de aplicaciones web y microservicios con Spring Framework más rápido e inyectar fácilmente dependencias adicionales.
@@ -45,7 +45,7 @@ d) Buscar contacto
 e) Mostrar todos los contactos
 f) Salir del programa
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/68a50dc7-4e7f-4e38-870f-d4ee5a1fb88e)   
-Para iniciar podemos apreciar la implementación de bibliotecas para el manejo de errores en las entradas (Recordemos que es una de las situaciones más volátiles porque no sabemos como actuar el usuario), para poder leer archivos o entradas. Después con un modelo de ASCII ART mismo que puede mejorar en el post mortem del sistema para aprovechar las dependencias como Spring aplicando un "banner"
+Para iniciar podemos apreciar la implementación de bibliotecas para el manejo de errores en las entradas (Recordemos que es una de las situaciones más volátiles porque no sabemos como actuar el usuario), para poder leer archivos o entradas. Después con un modelo de ASCII ART mismo que puede mejorar en el post mortem del sistema para aprovechar las dependencias como Spring aplicando un "banner"      
 ![image](https://github.com/OverNuke/FriasGarcia_LibretaDirecciones/assets/165818424/c5a61044-f29d-4801-ab9f-4237b18f5c7f)   
 
 En el método displayMenu comienza mostrando algunos mensajes de bienvenida después comienza un loop que imprime el menú cada vez que se termine un ciclo.
